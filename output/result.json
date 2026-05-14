@@ -1,0 +1,75 @@
+{
+    "total_students": 10000,
+    "top_10": [
+        {
+            "student_id": "S02896",
+            "GPA": 4.0,
+            "exam_score": 100.0,
+            "study_hours": 9.4,
+            "avg_score": 62.33
+        },
+        {
+            "student_id": "S00210",
+            "GPA": 4.0,
+            "exam_score": 100.0,
+            "study_hours": 9.3,
+            "avg_score": 62.17
+        },
+        {
+            "student_id": "S06892",
+            "GPA": 4.0,
+            "exam_score": 100.0,
+            "study_hours": 8.8,
+            "avg_score": 61.33
+        },
+        {
+            "student_id": "S08249",
+            "GPA": 4.0,
+            "exam_score": 100.0,
+            "study_hours": 8.6,
+            "avg_score": 61.0
+        },
+        {
+            "student_id": "S03717",
+            "GPA": 4.0,
+            "exam_score": 100.0,
+            "study_hours": 8.4,
+            "avg_score": 60.67
+        },
+        {
+            "student_id": "S01616",
+            "GPA": 4.0,
+            "exam_score": 100.0,
+            "study_hours": 8.3,
+            "avg_score": 60.5
+        },
+        {
+            "student_id": "S01958",
+            "GPA": 4.0,
+            "exam_score": 100.0,
+            "study_hours": 8.2,
+            "avg_score": 60.33
+        },
+        {
+            "student_id": "S02306",
+            "GPA": 4.0,
+            "exam_score": 100.0,
+            "study_hours": 8.2,
+            "avg_score": 60.33
+        },
+        {
+            "student_id": "S03983",
+            "GPA": 4.0,
+            "exam_score": 100.0,
+            "study_hours": 8.2,
+            "avg_score": 60.33
+        },
+        {
+            "student_id": "S04998",
+            "GPA": 4.0,
+            "exam_score": 100.0,
+            "study_hours": 8.2,
+            "avg_score": 60.33
+        }
+    ]
+}
